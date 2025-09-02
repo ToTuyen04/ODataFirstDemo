@@ -1,0 +1,6 @@
+@ODataProduct_HostAddress = http://localhost:5048
+
+GET {{ODataProduct_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
